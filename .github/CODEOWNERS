@@ -1,0 +1,23 @@
+# Code ownership / review routing for digibang
+# The owner of an area is the natural reviewer for `decision: change` PRs there.
+# See WORKFLOW.md for the decision-gate rules.
+#
+# Default owner - software lead
+*                               @TommyTealu
+
+# Game engine, battle logic, creature data
+/src/digibang/engine/           @TommyTealu
+/src/digibang/battle/           @TommyTealu
+/src/digibang/creatures/        @TommyTealu
+
+# Display rendering
+/src/digibang/display/          @TommyTealu
+
+# RF / hardware (Will): transport integration, display driver, Pi setup
+/src/digibang/transport/        @stunglebungus
+/src/digibang/hardware/         @stunglebungus
+/docs/hardware/                 @stunglebungus
+
+# Docs and governance - shared, default owner reviews
+/WORKFLOW.md                    @TommyTealu
+/docs/                          @TommyTealu

@@ -1,0 +1,15 @@
+# Who operates this repo. Source of truth for agent identity, keyed by
+# `git config user.email`. The `onboard` skill adds new operators here.
+# See AGENTS.md > Identity.
+
+[contributors."thomaseguia@gmail.com"]
+name = "Tommy"
+handle = "TommyTealu"
+role = "software"      # game engine, battle logic, display rendering
+callsign = "MESSITER"
+
+[contributors."willshort95@gmail.com"]
+name = "Will"
+handle = "stunglebungus"
+role = "rf"            # RF transport, hardware integration, Pi setup
+callsign = "HOMER"

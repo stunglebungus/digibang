@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Secrets / config
+.env
+*.key
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime
+*.log
+data/
+saves/
+
+# Sprites / assets (add real sprites via git-lfs or a separate step)
+assets/sprites/*.png
+assets/sprites/*.bmp
+
+# Git worktrees
+.worktrees/
+
+# Device-local assistant config (per-person, never shared)
+CLAUDE.local.md
+.claude/settings.local.json

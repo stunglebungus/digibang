@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "digibang"
+version = "0.1.0"
+description = "LoRa-linked creature battler on SSD1306 OLED displays"
+requires-python = ">=3.11"
+dependencies = [
+    "luma.oled",
+    "pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
